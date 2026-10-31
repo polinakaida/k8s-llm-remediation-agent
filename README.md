@@ -9,17 +9,17 @@ Final year project, BSc Computer Science, London South Bank University.
 
 ## Overview
 
-This project builds and evaluates an agent that uses locally hosted, open-weight language models to diagnose faults in a local Kubernetes cluster and propose fixes. Every proposed action passes through a safety layer before it can be executed. The agent is compared with a transparent rule-based baseline under controlled experimental conditions.
+This project builds and evaluates an agent that uses locally hosted, open-weight language models to diagnose faults in a local Kubernetes cluster and propose fixes. Every proposed action passes through a safety layer before it can be executed. The agent is compared with a transparent rule-based baseline (which also diagnoses and remediates, using the same action catalogue and recovery checks) under controlled experimental conditions.
 
 ## Research question
 
-**Main question:** How accurately and reliably can locally hosted open-weight language models diagnose and safely remediate known Kubernetes faults, compared with a rule-based baseline, under controlled experimental conditions?
+**Main question:** How accurately and reliably can locally hosted open-weight language models diagnose predefined Kubernetes faults and restore service through validated remediation actions, compared with a rule-based baseline, across repeated controlled experiments?
 
 **Supporting questions:**
 
-1. How does model choice or size affect root-cause accuracy and remediation success?
-2. How much does the safety layer reduce unsafe execution, and what does it cost in recovery time?
-3. Which fault types are hardest for the agent, and why?
+1. **RQ1:** How do model selection and parameter size affect root-cause diagnosis accuracy, remediation success and inference performance?
+2. **RQ2:** To what extent does a separate safety layer prevent unsafe remediation actions while allowing valid actions, and what impact does it have on remediation overhead and recovery time?
+3. **RQ3:** How does performance vary across Kubernetes fault categories, and what factors contribute to unsuccessful diagnoses and remediation attempts?
 
 See [docs/research-questions.md](docs/research-questions.md) for details.
 
@@ -47,7 +47,7 @@ cluster/    kind and Helm configuration
 faults/     fault injection, reset scripts and specifications
 agent/      evidence collection and model calls
 safety/     action catalogue, policy and validation
-baseline/   rule-based diagnostic engine
+baseline/   rule-based diagnostic and remediation engine
 eval/       experiment runner and analysis
 results/    raw experiment results (JSONL)
 docs/       research questions, notes and report drafts
