@@ -53,3 +53,13 @@
 - Evidence: evidence/05-healthy-20261213T193130Z
 - Collection completeness describes successful reads, not application health.
 - Metrics, dedicated read-only RBAC, diagnosis and remediation remain outstanding.
+
+## 2026-12-13T20:55:56.0944066Z - Planned model installation
+
+- Installed qwen3:8b-q4_K_M and qwen3:14b-q4_K_M.
+- Removed the previously installed qwen3.5:9b model.
+- Ollama CLI version: 0.40.21.
+- Model storage: D:\Ollama\Models.
+- Saved model manifest digests, quantisation details, version and storage paths.
+- Evidence: evidence/07-model-download-20261213T205158Z
+- Inference, GPU residency, context limits and latency testing remain planned.
