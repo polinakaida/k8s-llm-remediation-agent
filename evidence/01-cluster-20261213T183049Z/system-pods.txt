@@ -1,0 +1,10 @@
+﻿NAMESPACE            NAME                                            READY   STATUS    RESTARTS   AGE
+kube-system          coredns-589f44dc88-dklp2                        1/1     Running   0          6m57s
+kube-system          coredns-589f44dc88-qsqrv                        1/1     Running   0          6m57s
+kube-system          etcd-rca-lab-control-plane                      1/1     Running   0          7m4s
+kube-system          kindnet-jfrgt                                   1/1     Running   0          6m57s
+kube-system          kube-apiserver-rca-lab-control-plane            1/1     Running   0          7m4s
+kube-system          kube-controller-manager-rca-lab-control-plane   1/1     Running   0          7m4s
+kube-system          kube-proxy-7n528                                1/1     Running   0          6m57s
+kube-system          kube-scheduler-rca-lab-control-plane            1/1     Running   0          7m4s
+local-path-storage   local-path-provisioner-56c4685b7c-lkq2d         1/1     Running   0          6m57s

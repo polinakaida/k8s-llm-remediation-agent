@@ -1,0 +1,42 @@
+﻿Captured UTC: 2026-12-13T18:30:49.7937783Z
+OS: Microsoft Windows 11 Pro
+Physical RAM bytes: 33378181120
+git version 2.56.0.windows.4
+kind v0.33.0 go1.26.7 windows/amd64
+Client Version: v1.36.1
+Kustomize Version: v5.8.1
+Client: Docker Engine - Community
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        c48360f
+ Built:             Tue Nov 24 19:49:13 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.102.0 (247973)
+ Engine:
+  Version:          29.10.1
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       54cd494
+  Built:            Tue Nov 24 19:44:43 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+CPUs=12 MemoryBytes=16285216768
+Python 3.14.10
+Python 3.15.2
+ollama version is 0.40.21
+NAME          ID              SIZE      MODIFIED   
+qwen3.5:9b    56671c2ab938    6.6 GB    7 days ago    
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 5070, 12227 MiB, 610.62
