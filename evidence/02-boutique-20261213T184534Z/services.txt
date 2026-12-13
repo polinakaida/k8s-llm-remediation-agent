@@ -1,0 +1,13 @@
+﻿NAME                    TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)     AGE
+adservice               ClusterIP   10.96.233.83    <none>        9555/TCP    4m48s
+cartservice             ClusterIP   10.96.65.114    <none>        7070/TCP    4m48s
+checkoutservice         ClusterIP   10.96.9.183     <none>        5050/TCP    4m48s
+currencyservice         ClusterIP   10.96.227.125   <none>        7000/TCP    4m48s
+emailservice            ClusterIP   10.96.229.66    <none>        5000/TCP    4m48s
+frontend                ClusterIP   10.96.239.241   <none>        80/TCP      4m48s
+frontend-external       ClusterIP   10.96.15.75     <none>        80/TCP      4m48s
+paymentservice          ClusterIP   10.96.127.152   <none>        50051/TCP   4m48s
+productcatalogservice   ClusterIP   10.96.143.73    <none>        3550/TCP    4m48s
+recommendationservice   ClusterIP   10.96.87.147    <none>        8080/TCP    4m48s
+redis-cart              ClusterIP   10.96.100.35    <none>        6379/TCP    4m47s
+shippingservice         ClusterIP   10.96.192.4     <none>        50051/TCP   4m47s

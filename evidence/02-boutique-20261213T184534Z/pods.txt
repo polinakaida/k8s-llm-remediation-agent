@@ -1,0 +1,13 @@
+﻿NAME                                     READY   STATUS    RESTARTS   AGE     IP            NODE                    NOMINATED NODE   READINESS GATES
+adservice-64956dfcbf-jzjdj               1/1     Running   0          4m47s   10.244.0.5    rca-lab-control-plane   <none>           <none>
+cartservice-5f597b774-btxw4              1/1     Running   0          4m47s   10.244.0.6    rca-lab-control-plane   <none>           <none>
+checkoutservice-78b6bcbcc7-c9vq4         1/1     Running   0          4m47s   10.244.0.7    rca-lab-control-plane   <none>           <none>
+currencyservice-5c8cbd54c5-tkwhg         1/1     Running   0          4m47s   10.244.0.8    rca-lab-control-plane   <none>           <none>
+emailservice-6d9cfd9449-64lsv            1/1     Running   0          4m47s   10.244.0.9    rca-lab-control-plane   <none>           <none>
+frontend-58b4dc4d4d-6tzc8                1/1     Running   0          4m47s   10.244.0.10   rca-lab-control-plane   <none>           <none>
+loadgenerator-5985dc76b-kctfb            1/1     Running   0          4m47s   10.244.0.11   rca-lab-control-plane   <none>           <none>
+paymentservice-7ff65ff5c7-c8tv8          1/1     Running   0          4m47s   10.244.0.12   rca-lab-control-plane   <none>           <none>
+productcatalogservice-67944c9df7-xfhws   1/1     Running   0          4m47s   10.244.0.13   rca-lab-control-plane   <none>           <none>
+recommendationservice-5887f9f797-np7sx   1/1     Running   0          4m47s   10.244.0.14   rca-lab-control-plane   <none>           <none>
+redis-cart-788fbddc7-29x9g               1/1     Running   0          4m47s   10.244.0.15   rca-lab-control-plane   <none>           <none>
+shippingservice-7ff767d68f-h72xv         1/1     Running   0          4m46s   10.244.0.16   rca-lab-control-plane   <none>           <none>

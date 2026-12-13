@@ -1,0 +1,13 @@
+﻿NAME                    READY   UP-TO-DATE   AVAILABLE   AGE
+adservice               1/1     1            1           4m47s
+cartservice             1/1     1            1           4m47s
+checkoutservice         1/1     1            1           4m47s
+currencyservice         1/1     1            1           4m47s
+emailservice            1/1     1            1           4m47s
+frontend                1/1     1            1           4m47s
+loadgenerator           1/1     1            1           4m47s
+paymentservice          1/1     1            1           4m47s
+productcatalogservice   1/1     1            1           4m47s
+recommendationservice   1/1     1            1           4m47s
+redis-cart              1/1     1            1           4m47s
+shippingservice         1/1     1            1           4m47s
