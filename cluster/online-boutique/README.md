@@ -14,14 +14,16 @@ Open http://127.0.0.1:8080.
 ## Verified
 - Initial snapshot: 12 available Deployments, 12 Ready Pods, zero restarts.
 - Homepage: HTTP 200 and expected store name present.
-- User confirmed product browsing and adding an item to the cart worked.
+- User confirmed browsing, adding to cart, checkout and an empty cart after checkout.
 
 ## Configuration
 - Dedicated namespace: boutique.
 - Kustomize configures the namespace and changes frontend-external to ClusterIP.
 - Upstream manifest is unchanged; provenance is recorded in SOURCE.md.
 - Evidence includes runtime image IDs in pods.json.
+- Redis is pinned by SHA256 digest in kustomization.yaml.
 
 ## Outstanding
-- Verify checkout and pin the floating redis:alpine image before experiments.
+- Automate application-level checks before controlled fault experiments.
 - Implement evidence collection, diagnosis, safety validation and fault recovery.
+

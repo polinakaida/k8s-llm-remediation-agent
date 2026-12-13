@@ -1,0 +1,8 @@
+﻿{
+    "recorded_utc":  "2026-12-13T19:05:32.5039422Z",
+    "verification_method":  "user-reported manual browser check",
+    "checkout_completed":  true,
+    "cart_empty_after_checkout":  true,
+    "screenshot":  "checkout-confirmation.png",
+    "screenshot_sha256":  "05BF5D61B81614EB9D69ADDEF856C8AE4EBC2129168589EE2748BFE61C657200"
+}
