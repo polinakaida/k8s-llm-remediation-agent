@@ -30,3 +30,26 @@
 - Redis rollout completed successfully.
 - Post-change evidence: evidence/03-redis-pin-20261213T190639Z
 - Online Boutique service images still use release tags; runtime digests are recorded.
+
+## 2026-12-13 - Python evidence collector implementation
+
+- Added a namespace-scoped collector using Kubernetes Python client 36.0.3.
+- Requires an explicit context and namespace; does not persist kubeconfig changes.
+- Captures Pods, Deployments, Services, EndpointSlices, retained Events and bounded current/init/previous logs.
+- Preserves missing reads and truncation as explicit partial evidence; refuses to overwrite existing snapshots.
+- Records collection intervals, limits, source identity and runtime versions.
+- Validation: 10 offline tests passed on Linux/Python 3.12.16, including forbidden API reads, missing previous logs, oversized logs and snapshot preservation; pip check passed.
+- Offline validation evidence: evidence/04-collector-development-20261213
+- Windows setup separately reported Python 3.14.10 and client 36.0.3 with pip check passing; running the collector against that cluster remains pending.
+- Metrics, dedicated read-only RBAC, diagnosis and remediation are not implemented in this milestone.
+
+## 2026-12-13T19:31:31.175209+00:00 - Windows collector validation
+
+- All 10 unit tests passed on Windows, as recorded in the terminal output.
+- Runtime: Python 3.14.10; Kubernetes client 36.0.3.
+- Live collection completed successfully with exit code 0.
+- Captured 12 Pods, 12 Deployments, 12 Services, 12 EndpointSlices, 109 Events and 13 log streams.
+- Saved installed dependency versions alongside the capture.
+- Evidence: evidence/05-healthy-20261213T193130Z
+- Collection completeness describes successful reads, not application health.
+- Metrics, dedicated read-only RBAC, diagnosis and remediation remain outstanding.

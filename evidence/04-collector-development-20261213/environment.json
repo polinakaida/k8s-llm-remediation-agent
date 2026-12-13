@@ -1,0 +1,10 @@
+{
+  "recorded_date": "2026-12-13",
+  "validation_type": "offline tests with mocked Kubernetes API responses",
+  "platform": "Linux",
+  "python_version": "3.12.16",
+  "kubernetes_client_version": "36.0.3",
+  "tests_passed": 10,
+  "source_sha256": "31cd76b49a0356cb1771aa29b79f5bf2ef62fddb919f9ec32501d301c40a4e4d",
+  "live_windows_cluster_validation": "pending"
+}
