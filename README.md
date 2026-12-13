@@ -1,4 +1,4 @@
-# k8s-llm-remediation-agent
+﻿# k8s-llm-remediation-agent
 
 **An LLM-Based Agent for Root-Cause Analysis and Safe Automated Remediation in Kubernetes**
 
@@ -34,7 +34,7 @@ See [docs/research-questions.md](docs/research-questions.md) for details.
 ## Planned technology
 
 - Docker and kind (local Kubernetes)
-- An open-source microservices demo application
+- Online Boutique v0.10.7 (synthetic microservices workload)
 - Prometheus and Grafana (monitoring), installed with Helm
 - Python and the Kubernetes Python client
 - Ollama with open-weight language models
@@ -55,8 +55,13 @@ docs/       research questions, notes and report drafts
 
 ## Status
 
-Early development (setup phase). All experiments run in an isolated local environment with no real user data.
+Early development. The local kind cluster and Online Boutique are deployed and verified, with setup evidence and manual checkout results recorded in [docs/progress-log.md](docs/progress-log.md).
+
+The first Python evidence collector has passed 10 tests on Windows and completed a live capture from the local Kubernetes lab. See [docs/evidence-collector.md](docs/evidence-collector.md) for setup, usage and collection limits.
+
+Diagnosis, the rule-based baseline, safety enforcement and automated fault recovery remain planned. All experiments run in an isolated local environment with no real user data.
 
 ## Licence
 
 All rights reserved until the project has been assessed.
+

@@ -1,0 +1,15 @@
+test_continuation_token_marks_truncation (test_collect_evidence.CollectorTests.test_continuation_token_marks_truncation) ... ok
+test_existing_snapshot_is_never_overwritten (test_collect_evidence.CollectorTests.test_existing_snapshot_is_never_overwritten) ... ok
+test_forbidden_resource_read_is_partial_evidence_not_an_empty_success (test_collect_evidence.CollectorTests.test_forbidden_resource_read_is_partial_evidence_not_an_empty_success) ... ok
+test_healthy_capture_has_bounded_namespaced_reads_and_no_metadata_history (test_collect_evidence.CollectorTests.test_healthy_capture_has_bounded_namespaced_reads_and_no_metadata_history) ... ok
+test_init_container_logs_are_collected (test_collect_evidence.CollectorTests.test_init_container_logs_are_collected) ... ok
+test_missing_context_fails_without_falling_back_or_creating_snapshot (test_collect_evidence.CollectorTests.test_missing_context_fails_without_falling_back_or_creating_snapshot) ... ok
+test_missing_previous_logs_preserve_current_logs_and_report_failure (test_collect_evidence.CollectorTests.test_missing_previous_logs_preserve_current_logs_and_report_failure) ... ok
+test_oversized_multibyte_log_response_is_bounded_and_json_serializable (test_collect_evidence.CollectorTests.test_oversized_multibyte_log_response_is_bounded_and_json_serializable) ... ok
+test_partial_capture_is_saved_with_exit_code_two (test_collect_evidence.CollectorTests.test_partial_capture_is_saved_with_exit_code_two) ... ok
+test_unavailable_pods_are_not_misreported_as_an_empty_healthy_namespace (test_collect_evidence.CollectorTests.test_unavailable_pods_are_not_misreported_as_an_empty_healthy_namespace) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.029s
+
+OK
