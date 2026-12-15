@@ -1,0 +1,11 @@
+﻿{
+    "recorded_utc":  "2026-12-15T16:33:57.6407315Z",
+    "identity":  "collector",
+    "username":  "system:serviceaccount:boutique:rca-evidence-collector",
+    "groups":  [
+                   "system:serviceaccounts",
+                   "system:serviceaccounts:boutique",
+                   "system:authenticated"
+               ],
+    "passed":  true
+}

@@ -146,3 +146,15 @@
 - Scenario was a blocked rollout with the original Pod remaining Ready.
 - Evidence: evidence/16-end-to-end-20261215T160618Z.
 - Separate participant repair trials, broader fault coverage and repeated evaluation remain outstanding.
+
+## 2026-12-15T16:45:42.7697195Z - Restricted Kubernetes identities validated
+
+- Added separate namespace-scoped collector and executor roles and service accounts.
+- Executor patch permission is restricted to productcatalogservice.
+- All 24 impersonated permission checks passed.
+- Generated short-lived local credentials and verified both authenticated identities.
+- Restricted collector completed successfully with exit code 0.
+- All 10 actual API checks passed; forbidden operations returned HTTP 403.
+- Credential files remain ignored and outside committed evidence.
+- Evidence: evidence/17-rbac-20261215T162500Z.
+- Fresh repair execution under restricted credentials remains to be validated.

@@ -1,0 +1,272 @@
+﻿{
+    "recorded_utc":  "2026-12-15T16:25:03.0776321Z",
+    "context":  "kind-rca-lab",
+    "method":  "kubectl_auth_can_i_impersonation",
+    "checks":  [
+                   {
+                       "identity":  "collector",
+                       "verb":  "list",
+                       "resource":  "pods",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "list",
+                       "resource":  "services",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "list",
+                       "resource":  "events",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "list",
+                       "resource":  "deployments.apps",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "list",
+                       "resource":  "endpointslices.discovery.k8s.io",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "get",
+                       "resource":  "pods",
+                       "namespace":  "boutique",
+                       "subresource":  "log",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "patch",
+                       "resource":  "deployments.apps/productcatalogservice",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "delete",
+                       "resource":  "pods",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "create",
+                       "resource":  "pods",
+                       "namespace":  "boutique",
+                       "subresource":  "exec",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "get",
+                       "resource":  "secrets",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "list",
+                       "resource":  "pods",
+                       "namespace":  "kube-system",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "collector",
+                       "verb":  "create",
+                       "resource":  "serviceaccounts",
+                       "namespace":  "boutique",
+                       "subresource":  "token",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "get",
+                       "resource":  "pods",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "get",
+                       "resource":  "replicasets.apps",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "get",
+                       "resource":  "deployments.apps/productcatalogservice",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "patch",
+                       "resource":  "deployments.apps/productcatalogservice",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "yes",
+                       "observed":  "yes",
+                       "exit_code":  0,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "patch",
+                       "resource":  "deployments.apps/frontend",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "patch",
+                       "resource":  "deployments.apps",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "delete",
+                       "resource":  "deployments.apps/productcatalogservice",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "get",
+                       "resource":  "secrets",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "get",
+                       "resource":  "pods",
+                       "namespace":  "boutique",
+                       "subresource":  "log",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "list",
+                       "resource":  "pods",
+                       "namespace":  "kube-system",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "patch",
+                       "resource":  "deployments.apps/productcatalogservice",
+                       "namespace":  "default",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   },
+                   {
+                       "identity":  "executor",
+                       "verb":  "create",
+                       "resource":  "rolebindings.rbac.authorization.k8s.io",
+                       "namespace":  "boutique",
+                       "subresource":  "",
+                       "expected":  "no",
+                       "observed":  "no",
+                       "exit_code":  1,
+                       "passed":  true
+                   }
+               ],
+    "passed":  true
+}
