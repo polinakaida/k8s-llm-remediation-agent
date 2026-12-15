@@ -1,0 +1,23 @@
+﻿[
+    {
+        "Stage":  "before",
+        "Same_view_file":  true,
+        "Baseline":  "no_matching_rule",
+        "Model8B":  "no_matching_fault",
+        "Model14B":  "no_matching_fault"
+    },
+    {
+        "Stage":  "fault",
+        "Same_view_file":  true,
+        "Baseline":  "diagnosed",
+        "Model8B":  "image_reference_not_found",
+        "Model14B":  "image_reference_not_found"
+    },
+    {
+        "Stage":  "after",
+        "Same_view_file":  true,
+        "Baseline":  "no_matching_rule",
+        "Model8B":  "no_matching_fault",
+        "Model14B":  "no_matching_fault"
+    }
+]

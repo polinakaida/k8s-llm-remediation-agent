@@ -1,2 +1,5 @@
 
 /cluster/online-boutique/upstream/* -text
+
+*.view.json -text
+*.view.audit.json -text

@@ -98,3 +98,16 @@
 - Evidence: evidence/10-ollama14b-smoke-20261215T141031Z
 - Evidence: evidence/11-ollama-client-20261215T141649Z
 - Kubernetes diagnosis and action-policy enforcement remain outstanding.
+
+## 2026-12-15T15:28:57.8294710Z - Shared-input model diagnosis
+
+- Prepared bounded diagnostic views with explicit omissions and audit hashes.
+- Confirmed baseline and both models read identical view files.
+- Preserved the initial 8B citation-grounding failure.
+- Clarified the event-ID contract in prompt V2 without weakening validation.
+- Both models matched the known fault and before/after controls under V2.
+- All 48 tests passed on Windows.
+- Evidence: evidence/12-shared-input-20261215T143756Z
+- Evidence: evidence/13-model-diagnosis-20261215T145934Z
+- These were development checks covering one fault family.
+- Action proposals, policy enforcement and automated remediation remain outstanding.
