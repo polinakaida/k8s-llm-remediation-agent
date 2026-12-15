@@ -54,6 +54,18 @@
 - Collection completeness describes successful reads, not application health.
 - Metrics, dedicated read-only RBAC, diagnosis and remediation remain outstanding.
 
+## 2026-12-13T19:58:27.2822552Z - First image-pull fault and reset
+
+- Added reusable Python injection and reset controls for the fixed lab target.
+- Confirmed nonexistent image tag through registry NotFound events.
+- Observed ErrImagePull and ImagePullBackOff on the replacement Pod.
+- Saved complete before/after captures and partial fault evidence with unavailable logs.
+- Restored the original image and confirmed rollout completion.
+- All eight independent post-reset verification checks passed.
+- Original Pod was Ready in the fault snapshot; HTTP availability during the fault was not measured.
+- Trial evidence: evidence/06-image-pull-20261213T194810Z
+- This was an operator-controlled trial; automated diagnosis and agent safety enforcement remain outstanding.
+
 ## 2026-12-13T20:55:56.0944066Z - Planned model installation
 
 - Installed qwen3:8b-q4_K_M and qwen3:14b-q4_K_M.
