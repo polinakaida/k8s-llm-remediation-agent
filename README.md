@@ -59,10 +59,8 @@ Early development. The local kind cluster and Online Boutique are deployed and v
 
 The first Python evidence collector has passed 10 tests on Windows and completed a live capture from the local Kubernetes lab. See [docs/evidence-collector.md](docs/evidence-collector.md) for setup, usage and collection limits.
 
-The first rule-based diagnostic module identifies registry image-reference failures. Model-based diagnosis, action proposals, safety enforcement and automated remediation remain planned. All experiments run in an isolated local environment with no real user data.
+The first rule-based diagnostic module identifies registry image-reference failures. Both local Qwen3 models now produce structured diagnoses from the same compact inputs as the baseline. Development checks cover one image-pull fault and its before/after controls. See [model diagnosis](docs/model-diagnosis.md). Action proposals, safety enforcement and automated remediation remain planned. All experiments run in an isolated local environment with no real user data.
 
 ## Licence
 
 All rights reserved until the project has been assessed.
-
-
