@@ -111,3 +111,38 @@
 - Evidence: evidence/13-model-diagnosis-20261215T145934Z
 - These were development checks covering one fault family.
 - Action proposals, policy enforcement and automated remediation remain outstanding.
+
+## 2026-12-15T15:57:13.7843533Z - Typed proposals and live safety validation
+
+- Added a constrained image-restore catalogue shared by baseline and model action selection.
+- Added strict proposal schemas and independent static scope/image checks.
+- Baseline abstained on before/after controls and proposed restoration for the fault.
+- Both local Qwen3 models selected the eligible restore action.
+- Added read-only verification of live Pod-to-ReplicaSet-to-Deployment ownership by UID.
+- Archived proposal was rejected with HTTP 404 because its source Pod no longer existed.
+- All 78 Windows unit tests passed.
+- Evidence: evidence/14-safe-remediation-20261215T153848Z.
+- Approval, execution and automated recovery verification remain outstanding.
+
+## 2026-12-15T16:06:08.3495425Z - Conditional executor implementation
+
+- Added server-side dry-run and explicitly approved simulated execution.
+- Executor repeats live ownership checks before constructing its patch.
+- Patch tests Deployment UID, resourceVersion and current image before replacement.
+- Audit events are flushed before the patch request; client retries are disabled.
+- Simulated denial was rejected before client creation; mutation was not attempted.
+- All 90 Windows unit tests passed.
+- Evidence: evidence/15-executor-20261215T160054Z.
+- Live end-to-end repair and independent recovery verification remain outstanding.
+- Prototype currently uses the operator kubeconfig; dedicated RBAC remains outstanding.
+
+## 2026-12-15T16:16:31.3737328Z - First verified model-selected repair
+
+- Captured fresh before, fault and after snapshots.
+- Baseline and both models identified the image-reference failure using identical shared inputs.
+- All participants abstained on the before/after controls and selected the same fault proposal.
+- Executed the 8B-selected proposal after dry-run, simulated approval and fresh live checks.
+- Rollout completed; all 17 independent verification checks passed.
+- Scenario was a blocked rollout with the original Pod remaining Ready.
+- Evidence: evidence/16-end-to-end-20261215T160618Z.
+- Separate participant repair trials, broader fault coverage and repeated evaluation remain outstanding.

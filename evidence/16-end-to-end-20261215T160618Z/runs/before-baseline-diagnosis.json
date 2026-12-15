@@ -1,0 +1,15 @@
+{
+  "baseline_version": "0.1.0",
+  "capture_id": "85dea3de-3406-46cc-b2aa-04b6188f2fb0",
+  "context": "kind-rca-lab",
+  "namespace": "boutique",
+  "input_collection_complete": false,
+  "critical_evidence_issues": [],
+  "findings": [],
+  "abstentions": [],
+  "status": "no_matching_rule",
+  "diagnosis_latency_ms": 0.006,
+  "recorded_utc": "2026-12-15T16:08:39.568059+00:00",
+  "input_sha256": "3b35d183175a6a385766299057768dc5d38c4218fa85f0113bdd179d2e7e0f40",
+  "source_sha256": "d8b39aad05ad009a398dfd66b8e9be17a3930d00a0f3598b9b90a807d2cd9f3f"
+}

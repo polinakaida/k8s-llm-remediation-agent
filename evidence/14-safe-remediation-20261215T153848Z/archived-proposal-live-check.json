@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-12-15T15:50:02.566328+00:00",
+  "mode": "read_only",
+  "execution_authorised": false,
+  "source_sha256": "3ca651f806924045906557317450daabc6cc551ea846e638271d74cea19f8a71",
+  "input_sha256": "56d07c731eb331677f917130009614e1d4bc2a2c9956de9cfd4b53fe5f593cd8",
+  "policy": {
+    "policy_version": "image-restore-v1",
+    "static_allowed": true,
+    "execution_authorised": false,
+    "approval_required": true,
+    "reasons": [],
+    "proposal_sha256": "9ce143484bd64cd4fe468d18851d060fe2caae9cc2f3a4598fa592eecdd049cb"
+  },
+  "status": "rejected",
+  "error": {
+    "phase": "live_identity",
+    "reason": "kubernetes_read_failed",
+    "http_status": 404
+  },
+  "completed_at": "2026-12-15T15:50:02.622186+00:00"
+}

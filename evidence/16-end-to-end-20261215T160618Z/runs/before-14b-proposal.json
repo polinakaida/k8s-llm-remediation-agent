@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-12-15T16:08:56.054930+00:00",
+  "participant": "qwen3:14b-q4_K_M",
+  "proposal_contract_version": "1",
+  "runner_sha256": "471b5e511a5ce409101616b9ab57e3aeaac3d0e0505f4abd04cfaa7c8ecf6868",
+  "catalogue_sha256": "bc6e237beaf1fceccfedf4e18a385cf6ed7fd88f28c31828b94858de261a0b66",
+  "execution_authorised": false,
+  "input_sha256": "3b35d183175a6a385766299057768dc5d38c4218fa85f0113bdd179d2e7e0f40",
+  "diagnosis_sha256": "d703e97f689e839a2875920e0f1efe07648f6a512a9496cfc999c4586672f09e",
+  "diagnosis": {
+    "category": "no_matching_fault",
+    "pod": null,
+    "container": null,
+    "evidence": []
+  },
+  "candidate": null,
+  "selection": {
+    "action": "abstain",
+    "candidate_id": null
+  },
+  "proposal": null,
+  "policy": null,
+  "status": "abstained",
+  "completed_at": "2026-12-15T16:08:56.061026+00:00"
+}
