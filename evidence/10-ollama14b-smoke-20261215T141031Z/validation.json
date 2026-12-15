@@ -1,0 +1,14 @@
+﻿{
+    "recorded_utc":  "2026-12-15T14:11:03.1051144Z",
+    "model":  "qwen3:14b-q4_K_M",
+    "schema_valid":  true,
+    "values_correct":  true,
+    "done":  true,
+    "done_reason":  "stop",
+    "wall_seconds":  23.0829541,
+    "api_total_seconds":  23.077,
+    "load_seconds":  13.998,
+    "generation_seconds":  0.313,
+    "requested_context":  4096,
+    "thinking_requested":  false
+}

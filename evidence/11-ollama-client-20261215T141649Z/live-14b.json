@@ -1,0 +1,71 @@
+{
+  "test_kind": "structured_output_smoke",
+  "started_at": "2026-12-15T14:20:11.924405+00:00",
+  "source_sha256": "cf02903ec4ec479256438430f30d57d7783b5df9efc3ef6ff92fa4a7f52f9265",
+  "runner_sha256": "df79f2331b9b30e4513fb278f1e46b9751b2514546a19eb9cb4da37c78050ee5",
+  "passed": true,
+  "input_request_sha256": "19aea9062e83de3c8e4fde1da45e02fd38a7d4d1455bdead078be4118a70619a",
+  "request": {
+    "model": "qwen3:14b-q4_K_M",
+    "messages": [
+      {
+        "content": "Extract the requested fields. Return only JSON matching the supplied schema.",
+        "role": "system"
+      },
+      {
+        "content": "Extract fields from this text: service=catalogue; replicas=2.",
+        "role": "user"
+      }
+    ],
+    "format": {
+      "additionalProperties": false,
+      "properties": {
+        "replicas": {
+          "type": "integer"
+        },
+        "service": {
+          "type": "string"
+        }
+      },
+      "type": "object",
+      "required": [
+        "service",
+        "replicas"
+      ]
+    },
+    "stream": false,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 128,
+      "seed": 42,
+      "temperature": 0
+    }
+  },
+  "response": {
+    "model": "qwen3:14b-q4_K_M",
+    "created_at": "2026-12-15T14:20:14.8085085Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"replicas\": 2, \"service\": \"catalogue\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2879409500,
+    "load_duration": 2437599100,
+    "prompt_eval_count": 49,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 141192000,
+    "eval_count": 15,
+    "eval_duration": 298391000
+  },
+  "parsed": {
+    "replicas": 2,
+    "service": "catalogue"
+  },
+  "wall_seconds": 2.8850264999782667,
+  "schema_valid": true,
+  "values_correct": true,
+  "completed_at": "2026-12-15T14:20:14.810600+00:00"
+}

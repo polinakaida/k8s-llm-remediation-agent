@@ -85,3 +85,16 @@
 - All 21 collector and baseline tests passed on Windows.
 - Evidence: evidence/08-baseline-20261215T135427Z
 - Action proposals, policy validation and automated execution remain outstanding.
+
+## 2026-12-15T14:23:19.4218846Z - Local Ollama client validation
+
+- Added reusable Python JSON transport and a reproducible smoke-test runner.
+- All 31 collector, baseline and client tests passed on Windows.
+- Both Qwen3 Q4_K_M models returned valid, correct smoke-test JSON.
+- Both models showed 100% GPU placement at context 4096.
+- The Python client passed an additional live check using the 14B model.
+- Saved requests, responses, validation results, runtime placement and timing observations.
+- Evidence: evidence/09-ollama-smoke-20261215T140321Z
+- Evidence: evidence/10-ollama14b-smoke-20261215T141031Z
+- Evidence: evidence/11-ollama-client-20261215T141649Z
+- Kubernetes diagnosis and action-policy enforcement remain outstanding.
