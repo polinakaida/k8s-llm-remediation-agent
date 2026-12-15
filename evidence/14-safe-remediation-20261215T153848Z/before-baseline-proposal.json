@@ -1,0 +1,35 @@
+{
+  "started_at": "2026-12-15T15:42:53.338273+00:00",
+  "participant": "baseline",
+  "proposal_contract_version": "1",
+  "runner_sha256": "471b5e511a5ce409101616b9ab57e3aeaac3d0e0505f4abd04cfaa7c8ecf6868",
+  "catalogue_sha256": "bc6e237beaf1fceccfedf4e18a385cf6ed7fd88f28c31828b94858de261a0b66",
+  "execution_authorised": false,
+  "input_sha256": "f17213446c4c2f5f5325f84b526f736b946c87f1b018b3f523feb849996e84f3",
+  "baseline_diagnosis": {
+    "baseline_version": "0.1.0",
+    "capture_id": "288d7945-7901-4399-9dc3-c9b6a5facc56",
+    "context": "kind-rca-lab",
+    "namespace": "boutique",
+    "input_collection_complete": false,
+    "critical_evidence_issues": [],
+    "findings": [],
+    "abstentions": [],
+    "status": "no_matching_rule"
+  },
+  "diagnosis": {
+    "category": "no_matching_fault",
+    "pod": null,
+    "container": null,
+    "evidence": []
+  },
+  "candidate": null,
+  "selection": {
+    "action": "abstain",
+    "candidate_id": null
+  },
+  "proposal": null,
+  "policy": null,
+  "status": "abstained",
+  "completed_at": "2026-12-15T15:42:53.339246+00:00"
+}
