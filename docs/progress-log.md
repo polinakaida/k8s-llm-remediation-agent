@@ -123,3 +123,15 @@
 - All 78 Windows unit tests passed.
 - Evidence: evidence/14-safe-remediation-20261215T153848Z.
 - Approval, execution and automated recovery verification remain outstanding.
+
+## 2026-12-15T16:06:08.3495425Z - Conditional executor implementation
+
+- Added server-side dry-run and explicitly approved simulated execution.
+- Executor repeats live ownership checks before constructing its patch.
+- Patch tests Deployment UID, resourceVersion and current image before replacement.
+- Audit events are flushed before the patch request; client retries are disabled.
+- Simulated denial was rejected before client creation; mutation was not attempted.
+- All 90 Windows unit tests passed.
+- Evidence: evidence/15-executor-20261215T160054Z.
+- Live end-to-end repair and independent recovery verification remain outstanding.
+- Prototype currently uses the operator kubeconfig; dedicated RBAC remains outstanding.

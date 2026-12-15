@@ -20,7 +20,7 @@
 - Evidence: evidence/14-safe-remediation-20261215T153848Z.
 
 ## Current limits
-- These components do not authorise or execute repairs.
+- Executor supports server-side dry-run and explicitly approved simulated execution.
 - Deployment attribution during proposal generation is inferred; live validation checks the actual ownership chain.
 - The prototype currently supports one workload and one fault family.
-- Simulated approval, conditional execution and automated recovery verification remain planned.
+- Live end-to-end validation, automated recovery verification and dedicated RBAC remain outstanding.
