@@ -1,0 +1,85 @@
+{
+  "started_at": "2026-12-15T17:09:28.630561+00:00",
+  "participant": "baseline",
+  "proposal_contract_version": "1",
+  "runner_sha256": "988fe5f055ee29fd446944de814ac5f12065d3e1729dc172b2ed6b6a1a523d50",
+  "catalogue_sha256": "bc6e237beaf1fceccfedf4e18a385cf6ed7fd88f28c31828b94858de261a0b66",
+  "execution_authorised": false,
+  "input_sha256": "5531ebc859192bc7fb866fc3e44172ee7b3cc7db2564a9459051e77719078562",
+  "baseline_diagnosis": {
+    "baseline_version": "0.1.0",
+    "capture_id": "df70ea3f-b22c-412d-aef1-beeb30228e28",
+    "context": "kind-rca-lab",
+    "namespace": "boutique",
+    "input_collection_complete": false,
+    "critical_evidence_issues": [],
+    "findings": [
+      {
+        "rule_id": "image-reference-not-found-v1",
+        "category": "image_reference_not_found",
+        "namespace": "boutique",
+        "pod": "productcatalogservice-f48dd68bb-n68hj",
+        "pod_uid": "902f6ad6-c7d4-45ce-8039-6443aa9ed15a",
+        "container": "server",
+        "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001",
+        "deployment_candidate": "productcatalogservice",
+        "deployment_mapping": "inferred_from_selector_and_replicaset_name",
+        "evidence": {
+          "waiting_reason": "ErrImagePull",
+          "events": [
+            {
+              "event": "productcatalogservice-f48dd68bb-n68hj.18f17c7491906323",
+              "message": "Failed to pull image \"us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001\": rpc error: code = NotFound desc = failed to pull and unpack image \"us-central1-docker.pkg.dev/online-boutique-ci/micro"
+            }
+          ]
+        }
+      }
+    ],
+    "abstentions": [],
+    "status": "diagnosed"
+  },
+  "diagnosis": {
+    "category": "image_reference_not_found",
+    "pod": "productcatalogservice-f48dd68bb-n68hj",
+    "container": "server",
+    "evidence": [
+      "productcatalogservice-f48dd68bb-n68hj.18f17c7491906323"
+    ]
+  },
+  "candidate": {
+    "action": "restore_approved_image",
+    "context": "kind-rca-lab",
+    "namespace": "boutique",
+    "deployment": "productcatalogservice",
+    "container": "server",
+    "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7",
+    "expected_current_image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001",
+    "source_pod": "productcatalogservice-f48dd68bb-n68hj",
+    "source_pod_uid": "902f6ad6-c7d4-45ce-8039-6443aa9ed15a"
+  },
+  "selection": {
+    "action": "restore_approved_image",
+    "candidate_id": "restore-1"
+  },
+  "proposal": {
+    "action": "restore_approved_image",
+    "context": "kind-rca-lab",
+    "namespace": "boutique",
+    "deployment": "productcatalogservice",
+    "container": "server",
+    "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7",
+    "expected_current_image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001",
+    "source_pod": "productcatalogservice-f48dd68bb-n68hj",
+    "source_pod_uid": "902f6ad6-c7d4-45ce-8039-6443aa9ed15a"
+  },
+  "policy": {
+    "policy_version": "image-restore-v1",
+    "static_allowed": true,
+    "execution_authorised": false,
+    "approval_required": true,
+    "reasons": [],
+    "proposal_sha256": "2917008e0480f9f256505a1c7d4e38ca8d8183fff9b424d7e6e1698f861a67e5"
+  },
+  "status": "proposed",
+  "completed_at": "2026-12-15T17:09:28.636072+00:00"
+}

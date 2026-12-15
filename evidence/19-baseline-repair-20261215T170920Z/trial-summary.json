@@ -1,0 +1,11 @@
+﻿{
+    "started_utc":  "2026-12-15T17:09:21.5083915Z",
+    "participant":  "baseline",
+    "scenario":  "blocked_deployment_rollout",
+    "credential_mode":  "restricted_collector_and_executor",
+    "code_commit":  "47821ea5827ea49de7fe3583b17e69672f8ea209",
+    "runner_sha256":  "43ddac21435736c5dedb88cb3cab7a26620f5897e4d18595737e2e87640f5465",
+    "status":  "passed",
+    "operator_reset_used":  false,
+    "completed_utc":  "2026-12-15T17:09:32.7457881Z"
+}

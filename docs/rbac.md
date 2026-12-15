@@ -28,4 +28,4 @@
 - Evidence: evidence/17-rbac-20261215T162500Z.
 
 ## Next validation
-- Run fresh repair trials with these restricted identities.
+- Fresh baseline, 8B and 14B repairs passed using restricted identities; see docs/repair-trials.md.

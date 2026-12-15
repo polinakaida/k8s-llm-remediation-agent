@@ -1,0 +1,11 @@
+{
+  "source_sha256": "8c3dbdbe2c9dc97e39e390faa6aeb2ba12efa3ecf07d8b68f26335069ac54f7a",
+  "canonical_source_sha256": "ddff78453b52771948b8674cde1887a7b82fecef9856a8784d84ff2df8d399c4",
+  "canonical_view_sha256": "66acef8e4d2297f9763b321d6c8753b20f7ea1e1a48e9d33621e88ce4506e8b1",
+  "view_file_sha256": "41a3e3797e2536ff31537191dbf56d8113725ab1bbf29386bd5ccf6049dad959",
+  "builder_sha256": "7f6c6271977bdb1710884aec2d5d3da149afa05ae460e71eddc9beecf1e02414",
+  "source_collection_complete": true,
+  "view_bytes": 560,
+  "max_bytes": 2600,
+  "event_message_limit_chars": 240
+}
