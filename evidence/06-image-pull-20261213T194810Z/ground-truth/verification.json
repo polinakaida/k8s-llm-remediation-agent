@@ -1,0 +1,14 @@
+﻿{
+    "recorded_utc":  "2026-12-13T19:58:27.2822552Z",
+    "checks":  {
+                   "after_capture_complete":  true,
+                   "original_image_restored":  true,
+                   "reset_generation_observed":  true,
+                   "updated_replicas_match":  true,
+                   "ready_replicas_match":  true,
+                   "available_replicas_match":  true,
+                   "homepage_http_200":  true,
+                   "homepage_contains_store_name":  true
+               },
+    "passed":  true
+}
