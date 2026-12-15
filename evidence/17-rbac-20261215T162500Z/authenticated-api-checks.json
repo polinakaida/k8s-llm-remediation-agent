@@ -1,0 +1,81 @@
+{
+  "recorded_utc": "2026-12-15T16:41:38.864964+00:00",
+  "method": "authenticated_api_requests",
+  "context": "kind-rca-lab",
+  "verified_identities": {
+    "collector": "system:serviceaccount:boutique:rca-evidence-collector",
+    "executor": "system:serviceaccount:boutique:rca-remediation-executor"
+  },
+  "persistent_changes_requested": false,
+  "source_sha256": "493c62b942da6615b4ff8a5771d21dbd4f5214292825ca5d2f11bdc06b0c93f0",
+  "checks": [
+    {
+      "check": "collector_list_pods",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true
+    },
+    {
+      "check": "collector_list_secrets",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "check": "collector_patch_target",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "check": "collector_read_other_namespace",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "check": "executor_read_target",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true
+    },
+    {
+      "check": "executor_dry_patch_target",
+      "expected": "allowed",
+      "observed": "allowed",
+      "passed": true
+    },
+    {
+      "check": "executor_read_other_deployment",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "check": "executor_dry_patch_other_deployment",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "check": "executor_list_secrets",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    },
+    {
+      "check": "executor_read_other_namespace",
+      "expected": "http_403",
+      "observed": "http_403",
+      "passed": true,
+      "http_status": 403
+    }
+  ],
+  "passed": true
+}

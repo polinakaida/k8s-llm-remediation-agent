@@ -1,0 +1,11 @@
+﻿{
+    "recorded_utc":  "2026-12-15T16:33:57.6972051Z",
+    "identity":  "executor",
+    "username":  "system:serviceaccount:boutique:rca-remediation-executor",
+    "groups":  [
+                   "system:serviceaccounts",
+                   "system:serviceaccounts:boutique",
+                   "system:authenticated"
+               ],
+    "passed":  true
+}
