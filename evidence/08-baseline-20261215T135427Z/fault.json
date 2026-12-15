@@ -1,0 +1,36 @@
+{
+  "baseline_version": "0.1.0",
+  "capture_id": "59dd7038-ace2-4a26-86f6-32fe940a747a",
+  "context": "kind-rca-lab",
+  "namespace": "boutique",
+  "input_collection_complete": false,
+  "critical_evidence_issues": [],
+  "findings": [
+    {
+      "rule_id": "image-reference-not-found-v1",
+      "category": "image_reference_not_found",
+      "namespace": "boutique",
+      "pod": "productcatalogservice-f48dd68bb-896nm",
+      "pod_uid": "33ebb286-2853-4a69-93cf-861e5007a50e",
+      "container": "server",
+      "image": "us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001",
+      "deployment_candidate": "productcatalogservice",
+      "deployment_mapping": "inferred_from_selector_and_replicaset_name",
+      "evidence": {
+        "waiting_reason": "ErrImagePull",
+        "events": [
+          {
+            "event": "productcatalogservice-f48dd68bb-896nm.18f0e839da9f71ca",
+            "message": "Failed to pull image \"us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001\": rpc error: code = NotFound desc = failed to pull and unpack image \"us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001\": failed to resolve reference \"us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001\": us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice:v0.10.7001: not found"
+          }
+        ]
+      }
+    }
+  ],
+  "abstentions": [],
+  "status": "diagnosed",
+  "diagnosis_latency_ms": 0.071,
+  "recorded_utc": "2026-12-15T13:54:28.475116+00:00",
+  "input_sha256": "333a13d3c08aaf1457421ac0f3339ace7d18dd087a0e18a02851e9717219f89e",
+  "source_sha256": "95bf0faaa907321da8f0b4382f482716c840d3040e493cb6578608cd2b7d5f7b"
+}

@@ -59,9 +59,10 @@ Early development. The local kind cluster and Online Boutique are deployed and v
 
 The first Python evidence collector has passed 10 tests on Windows and completed a live capture from the local Kubernetes lab. See [docs/evidence-collector.md](docs/evidence-collector.md) for setup, usage and collection limits.
 
-Diagnosis, the rule-based baseline, safety enforcement and automated fault recovery remain planned. All experiments run in an isolated local environment with no real user data.
+The first rule-based diagnostic module identifies registry image-reference failures. Model-based diagnosis, action proposals, safety enforcement and automated remediation remain planned. All experiments run in an isolated local environment with no real user data.
 
 ## Licence
 
 All rights reserved until the project has been assessed.
+
 
