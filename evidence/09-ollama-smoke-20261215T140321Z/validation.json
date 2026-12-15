@@ -1,0 +1,11 @@
+﻿{
+    "recorded_utc":  "2026-12-15T14:04:58.8363836Z",
+    "model":  "qwen3:8b-q4_K_M",
+    "schema_valid":  true,
+    "values_correct":  true,
+    "done":  true,
+    "done_reason":  "stop",
+    "wall_seconds":  64.473161199999993,
+    "requested_context":  4096,
+    "thinking_requested":  false
+}

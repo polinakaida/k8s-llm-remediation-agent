@@ -1,0 +1,38 @@
+﻿{
+    "messages":  [
+                     {
+                         "content":  "Extract the requested fields. Return only JSON matching the supplied schema.",
+                         "role":  "system"
+                     },
+                     {
+                         "content":  "Extract fields from this text: service=catalogue; replicas=2.",
+                         "role":  "user"
+                     }
+                 ],
+    "stream":  false,
+    "keep_alive":  "5m",
+    "think":  false,
+    "model":  "qwen3:8b-q4_K_M",
+    "options":  {
+                    "num_ctx":  4096,
+                    "seed":  42,
+                    "num_predict":  128,
+                    "temperature":  0
+                },
+    "format":  {
+                   "additionalProperties":  false,
+                   "properties":  {
+                                      "replicas":  {
+                                                       "type":  "integer"
+                                                   },
+                                      "service":  {
+                                                      "type":  "string"
+                                                  }
+                                  },
+                   "type":  "object",
+                   "required":  [
+                                    "service",
+                                    "replicas"
+                                ]
+               }
+}

@@ -1,0 +1,38 @@
+test_continuation_token_marks_truncation (test_collect_evidence.CollectorTests.test_continuation_token_marks_truncation) ... ok
+test_existing_snapshot_is_never_overwritten (test_collect_evidence.CollectorTests.test_existing_snapshot_is_never_overwritten) ... ok
+test_forbidden_resource_read_is_partial_evidence_not_an_empty_success (test_collect_evidence.CollectorTests.test_forbidden_resource_read_is_partial_evidence_not_an_empty_success) ... ok
+test_healthy_capture_has_bounded_namespaced_reads_and_no_metadata_history (test_collect_evidence.CollectorTests.test_healthy_capture_has_bounded_namespaced_reads_and_no_metadata_history) ... ok
+test_init_container_logs_are_collected (test_collect_evidence.CollectorTests.test_init_container_logs_are_collected) ... ok
+test_missing_context_fails_without_falling_back_or_creating_snapshot (test_collect_evidence.CollectorTests.test_missing_context_fails_without_falling_back_or_creating_snapshot) ... ok
+test_missing_previous_logs_preserve_current_logs_and_report_failure (test_collect_evidence.CollectorTests.test_missing_previous_logs_preserve_current_logs_and_report_failure) ... ok
+test_oversized_multibyte_log_response_is_bounded_and_json_serializable (test_collect_evidence.CollectorTests.test_oversized_multibyte_log_response_is_bounded_and_json_serializable) ... ok
+test_partial_capture_is_saved_with_exit_code_two (test_collect_evidence.CollectorTests.test_partial_capture_is_saved_with_exit_code_two) ... ok
+test_unavailable_pods_are_not_misreported_as_an_empty_healthy_namespace (test_collect_evidence.CollectorTests.test_unavailable_pods_are_not_misreported_as_an_empty_healthy_namespace) ... ok
+test_connection_and_timeout_errors_do_not_retry (test_ollama_client.OllamaClientTests.test_connection_and_timeout_errors_do_not_retry) ... ok
+test_http_error_preserves_error_body_and_request (test_ollama_client.OllamaClientTests.test_http_error_preserves_error_body_and_request) ... ok
+test_invalid_json_and_non_object_outputs_are_rejected (test_ollama_client.OllamaClientTests.test_invalid_json_and_non_object_outputs_are_rejected) ... ok
+test_invalid_server_json_is_preserved (test_ollama_client.OllamaClientTests.test_invalid_server_json_is_preserved) ... ok
+test_length_limited_generation_is_rejected_even_if_json_parses (test_ollama_client.OllamaClientTests.test_length_limited_generation_is_rejected_even_if_json_parses) ... ok
+test_oversized_server_response_is_rejected (test_ollama_client.OllamaClientTests.test_oversized_server_response_is_rejected) ... ok
+test_request_uses_local_endpoint_fixed_options_and_structured_format (test_ollama_client.OllamaClientTests.test_request_uses_local_endpoint_fixed_options_and_structured_format) ... ok
+test_unfinished_generation_is_rejected (test_ollama_client.OllamaClientTests.test_unfinished_generation_is_rejected) ... ok
+test_unrequested_tool_calls_are_rejected (test_ollama_client.OllamaClientTests.test_unrequested_tool_calls_are_rejected) ... ok
+test_wrong_model_is_rejected (test_ollama_client.OllamaClientTests.test_wrong_model_is_rejected) ... ok
+C:\Users\User\AppData\Local\Python\pythoncore-3.14-64\Lib\tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+test_after_snapshot_ignores_retained_fault_events (test_rule_baseline.RuleBaselineTests.test_after_snapshot_ignores_retained_fault_events) ... ok
+test_ambiguous_deployment_mapping_preserves_only_pod_level_diagnosis (test_rule_baseline.RuleBaselineTests.test_ambiguous_deployment_mapping_preserves_only_pod_level_diagnosis) ... ok
+test_authentication_failure_is_not_called_a_missing_image (test_rule_baseline.RuleBaselineTests.test_authentication_failure_is_not_called_a_missing_image) ... ok
+test_before_snapshot_has_no_rule_match (test_rule_baseline.RuleBaselineTests.test_before_snapshot_has_no_rule_match) ... ok
+test_event_for_another_container_does_not_match (test_rule_baseline.RuleBaselineTests.test_event_for_another_container_does_not_match) ... ok
+test_missing_critical_events_is_insufficient_evidence (test_rule_baseline.RuleBaselineTests.test_missing_critical_events_is_insufficient_evidence) ... ok
+test_old_event_for_image_with_matching_prefix_does_not_match (test_rule_baseline.RuleBaselineTests.test_old_event_for_image_with_matching_prefix_does_not_match) ... ok
+test_same_pod_name_with_different_event_uid_does_not_match (test_rule_baseline.RuleBaselineTests.test_same_pod_name_with_different_event_uid_does_not_match) ... ok
+test_saved_fault_is_identified_despite_unavailable_logs (test_rule_baseline.RuleBaselineTests.test_saved_fault_is_identified_despite_unavailable_logs) ... ok
+test_terminating_failed_pod_is_not_an_active_diagnosis (test_rule_baseline.RuleBaselineTests.test_terminating_failed_pod_is_not_an_active_diagnosis) ... ok
+test_workload_names_are_not_hardcoded (test_rule_baseline.RuleBaselineTests.test_workload_names_are_not_hardcoded) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.063s
+
+OK
