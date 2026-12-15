@@ -75,3 +75,13 @@
 - Saved model manifest digests, quantisation details, version and storage paths.
 - Evidence: evidence/07-model-download-20261213T205158Z
 - Inference, GPU residency, context limits and latency testing remain planned.
+
+## 2026-12-15T13:58:51.5450272Z - First diagnostic baseline
+
+- Implemented an evidence-only rule for registry image-reference failures.
+- Before/fault/after captures produced 0/1/0 findings.
+- Identified the affected Pod, server container and unresolved image reference.
+- Deployment attribution is an inferred candidate, pending full ownership verification.
+- All 21 collector and baseline tests passed on Windows.
+- Evidence: evidence/08-baseline-20261215T135427Z
+- Action proposals, policy validation and automated execution remain outstanding.
