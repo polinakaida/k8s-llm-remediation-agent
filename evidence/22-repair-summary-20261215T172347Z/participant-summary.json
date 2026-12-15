@@ -1,0 +1,51 @@
+﻿{
+    "recorded_utc":  "2026-12-15T17:23:49.2774686Z",
+    "evaluation_type":  "development_trials",
+    "scenario":  "blocked_deployment_rollout",
+    "trials_per_participant":  1,
+    "participants":  [
+                         {
+                             "participant":  "baseline",
+                             "trial":  "evidence/19-baseline-repair-20261215T170920Z",
+                             "trial_passed":  true,
+                             "restricted_credentials":  true,
+                             "operator_cleanup_used":  false,
+                             "fault_category":  "image_reference_not_found",
+                             "diagnosis_and_proposal_linked_to_view":  true,
+                             "controls_abstained":  true,
+                             "dry_run_passed":  true,
+                             "apply_confirmed":  true,
+                             "recovery_checks":  18,
+                             "recovery_passed":  true
+                         },
+                         {
+                             "participant":  "14b",
+                             "trial":  "evidence/20-14b-repair-20261215T171925Z",
+                             "trial_passed":  true,
+                             "restricted_credentials":  true,
+                             "operator_cleanup_used":  false,
+                             "fault_category":  "image_reference_not_found",
+                             "diagnosis_and_proposal_linked_to_view":  true,
+                             "controls_abstained":  true,
+                             "dry_run_passed":  true,
+                             "apply_confirmed":  true,
+                             "recovery_checks":  18,
+                             "recovery_passed":  true
+                         },
+                         {
+                             "participant":  "8b",
+                             "trial":  "evidence/21-8b-restricted-repair-20261215T172125Z",
+                             "trial_passed":  true,
+                             "restricted_credentials":  true,
+                             "operator_cleanup_used":  false,
+                             "fault_category":  "image_reference_not_found",
+                             "diagnosis_and_proposal_linked_to_view":  true,
+                             "controls_abstained":  true,
+                             "dry_run_passed":  true,
+                             "apply_confirmed":  true,
+                             "recovery_checks":  18,
+                             "recovery_passed":  true
+                         }
+                     ],
+    "passed":  true
+}

@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-12-15T17:09:32.303468+00:00",
+  "scenario": "blocked_deployment_rollout",
+  "passed": true,
+  "verifier_sha256": "fd240902c6d1f2cb3636c59ad31558c681bf9e2347f2e3fa859ac799a4e48f40",
+  "input_sha256": {
+    "after_snapshot": "f515e3e4004e85ef0c5766a4139fea8c17efcc18bf28405d0a565b405e90536c",
+    "original_deployment": "a8b3efce3dbe45ec7efa2f1f77c48a32159028179acfa0d077278ad79c5566a9",
+    "proposal": "54f23897e7884b9a0fc51a68caf96fd01b64cb8473471d0a6358c61fba22011c",
+    "execution_journal": "5dbd661873d50842a4451229a619b5ece4ce9ba0c1009bf90e0f31c9a458588a"
+  },
+  "executed_participant": "baseline",
+  "http": {
+    "status": 200,
+    "contains_store_name": true,
+    "within_byte_limit": true
+  },
+  "checks": {
+    "after_capture_complete": true,
+    "correct_context": true,
+    "correct_namespace": true,
+    "one_confirmed_apply_event": true,
+    "same_deployment_uid": true,
+    "deployment_uid_matches_execution": true,
+    "approved_image_restored": true,
+    "applied_generation_observed": true,
+    "desired_replicas_positive": true,
+    "updated_replicas_match": true,
+    "ready_replicas_match": true,
+    "available_replicas_match": true,
+    "target_pods_ready_on_approved_image": true,
+    "failed_pod_removed": true,
+    "snapshot_taken_after_apply": true,
+    "homepage_http_200": true,
+    "homepage_contains_store_name": true,
+    "execution_input_hash_matches": true
+  }
+}

@@ -158,3 +158,14 @@
 - Credential files remain ignored and outside committed evidence.
 - Evidence: evidence/17-rbac-20261215T162500Z.
 - Fresh repair execution under restricted credentials remains to be validated.
+
+## 2026-12-15T17:23:56.5157523Z - Restricted participant repairs verified
+
+- Added reusable independent recovery verification and a versioned development trial runner.
+- All 98 Windows unit tests passed.
+- Baseline, 14B and 8B each completed a fresh repair using restricted identities.
+- Every trial passed dry-run, applied the repair and passed all 18 recovery checks.
+- Before/after controls abstained; no operator cleanup reset was required.
+- Trials cover one image-pull fault scenario, with one run per participant.
+- Participant summary: evidence/22-repair-summary-20261215T172347Z/participant-summary.json.
+- Broader fault coverage, repeated evaluation and additional safety experiments remain outstanding.
