@@ -1,0 +1,28 @@
+﻿{
+    "recorded_utc":  "2026-12-15T16:14:26.5865026Z",
+    "scenario":  "blocked_deployment_rollout",
+    "executed_participant":  "qwen3:8b-q4_K_M",
+    "after_snapshot_sha256":  "1c76ea7a34705339dd32bd7606942d04c0c6e50bac6012c4e811f9745689d3ca",
+    "execution_journal_sha256":  "e009f78218294d926be58ffff6dcde656b731262a86decb505479dcc77428a17",
+    "checks":  {
+                   "after_capture_complete":  true,
+                   "correct_context":  true,
+                   "correct_namespace":  true,
+                   "one_confirmed_apply_event":  true,
+                   "same_deployment_uid":  true,
+                   "deployment_uid_matches_execution":  true,
+                   "approved_image_restored":  true,
+                   "applied_generation_observed":  true,
+                   "desired_replicas_positive":  true,
+                   "updated_replicas_match":  true,
+                   "ready_replicas_match":  true,
+                   "available_replicas_match":  true,
+                   "target_pods_ready_on_approved_image":  true,
+                   "failed_pod_removed":  true,
+                   "snapshot_taken_after_apply":  true,
+                   "homepage_http_200":  true,
+                   "homepage_contains_store_name":  true
+               },
+    "http_error":  null,
+    "passed":  true
+}

@@ -135,3 +135,14 @@
 - Evidence: evidence/15-executor-20261215T160054Z.
 - Live end-to-end repair and independent recovery verification remain outstanding.
 - Prototype currently uses the operator kubeconfig; dedicated RBAC remains outstanding.
+
+## 2026-12-15T16:16:31.3737328Z - First verified model-selected repair
+
+- Captured fresh before, fault and after snapshots.
+- Baseline and both models identified the image-reference failure using identical shared inputs.
+- All participants abstained on the before/after controls and selected the same fault proposal.
+- Executed the 8B-selected proposal after dry-run, simulated approval and fresh live checks.
+- Rollout completed; all 17 independent verification checks passed.
+- Scenario was a blocked rollout with the original Pod remaining Ready.
+- Evidence: evidence/16-end-to-end-20261215T160618Z.
+- Separate participant repair trials, broader fault coverage and repeated evaluation remain outstanding.

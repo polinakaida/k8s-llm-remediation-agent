@@ -1,0 +1,40 @@
+﻿{
+    "recorded_utc":  "2026-12-15T16:16:20.7150448Z",
+    "run_type":  "development",
+    "scenario":  "blocked_deployment_rollout",
+    "executed_participant":  "qwen3:8b-q4_K_M",
+    "recovery_verification_passed":  true,
+    "comparison":  [
+                       {
+                           "stage":  "before",
+                           "same_view_file":  true,
+                           "baseline":  "no_matching_rule",
+                           "model_8b":  "no_matching_fault",
+                           "model_14b":  "no_matching_fault",
+                           "expected_results_match":  true,
+                           "proposal_statuses_match":  true,
+                           "identical_fault_proposal":  true
+                       },
+                       {
+                           "stage":  "fault",
+                           "same_view_file":  true,
+                           "baseline":  "diagnosed",
+                           "model_8b":  "image_reference_not_found",
+                           "model_14b":  "image_reference_not_found",
+                           "expected_results_match":  true,
+                           "proposal_statuses_match":  true,
+                           "identical_fault_proposal":  true
+                       },
+                       {
+                           "stage":  "after",
+                           "same_view_file":  true,
+                           "baseline":  "no_matching_rule",
+                           "model_8b":  "no_matching_fault",
+                           "model_14b":  "no_matching_fault",
+                           "expected_results_match":  true,
+                           "proposal_statuses_match":  true,
+                           "identical_fault_proposal":  true
+                       }
+                   ],
+    "passed":  true
+}

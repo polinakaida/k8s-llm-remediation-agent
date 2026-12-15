@@ -3,3 +3,4 @@
 
 *.view.json -text
 *.view.audit.json -text
+/evidence/** -text
